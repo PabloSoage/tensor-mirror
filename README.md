@@ -181,6 +181,11 @@ tensor-mirror differs from these in four ways:
   and RTX Blackwell. Hopper, Ada and B200 keep MMA-Sim's published values, unmeasured;
 - where the hardware disagreed with the published models, it says so, as listed above.
 
+## Support
+
+This is made in spare time and given away. If it is useful to you, you can
+[buy me a coffee on Ko-fi](https://ko-fi.com/pablosoage). Nothing is locked behind it.
+
 ## Licence
 
 Apache License 2.0, see [`LICENSE`](LICENSE). MMA-Sim, used as a test dependency, is MIT.
